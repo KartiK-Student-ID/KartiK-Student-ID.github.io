@@ -4,7 +4,7 @@ const CONFIG_PERSONAL = {
     location: 'Roorkee, Uttrakhand, India',
     email: 'kartikpandey.me@gmail.com',
     phone: '+91 936853####',
-    website: 'https://kartikbhai23.github.io/Kartik-Pandey/',
+    website: 'https://kartikpandey.me/',
     avatar: 'https://github.com/kartikbhai23.png',
     roles: [
         'AI/ML Engineer',
@@ -64,6 +64,11 @@ const CONFIG_EDUCATION = [
     },
 ];
 const CONFIG_EXPERIENCE = [
+    {
+        date: 'May 2026 – June 2026',
+        title: 'AI for Sustainability Virtual Intern',
+        body: '1M1B, Virtual — Explored AI and Generative AI tools for sustainability through real-world case studies and hands-on learning.',
+    },
      {
         date: 'June, 2025 – July, 2025',
         title: 'AI / ML Intern',
