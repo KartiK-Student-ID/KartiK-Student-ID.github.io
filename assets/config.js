@@ -143,9 +143,11 @@ const CONFIG_PROJECTS = [
     },
     {
         name: 'Movie Recommendation System',
+        cover: 'https://raw.githubusercontent.com/kartikbhai23/movie-recommendation-system/main/images/1.png',
         icon: 'fas fa-film',
         category: 'AI',
         github: 'https://github.com/kartikbhai23/movie-recommendation-system',
+        demo: 'https://movie-recommendation-system-six-phi.vercel.app/',
         description: 'A full-stack AI-powered movie discovery app with personalized recommendations, movie search, likes, and detailed movie cards. Built with React (Vite), FastAPI, Python, Pandas, and scikit-learn.',
     },
 ];
