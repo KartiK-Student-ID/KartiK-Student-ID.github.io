@@ -542,10 +542,11 @@ async function renderProjects() {
 
   const cards = await Promise.all(CONFIG_PROJECTS.map(async p => {
     const path = `assets/images/${p.cover}`;
-    const hasImg = p.cover ? await imageExists(path) : false;
+    const isRemoteCover = Boolean(p.cover && /^https?:\/\//i.test(p.cover));
+    const hasImg = p.cover ? (isRemoteCover || await imageExists(path)) : false;
 
     const thumbHtml = hasImg
-      ? `<img src="${path}" alt="${p.name}" loading="lazy">`
+      ? `<img src="${isRemoteCover ? p.cover : path}" alt="${p.name}" loading="lazy">`
       : `<div class="proj-thumb-icon"><i class="${p.icon}"></i></div>`;
 
     const ghBtn = p.github
