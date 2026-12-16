@@ -74,16 +74,6 @@ const CONFIG_EXPERIENCE = [
         title: 'Junior Enginner',
         body: '1 year Internship in Mechanical Domain.',
     },
-    // {
-    //     date: '2023 — 2024',
-    //     title: 'Research Projects',
-    //     body: 'Deepfake detection, neural network experiments.',
-    // },
-    // {
-    //     date: '2021 — 2023',
-    //     title: 'Self-learning Phase',
-    //     body: 'Python, C, ML, DL, cloud — self-taught foundation.',
-    //},
 ];
 
 const CONFIG_SKILLS = [
@@ -157,6 +147,14 @@ const CONFIG_PROJECTS = [
         github: 'https://github.com/kartikbhai23/movie-recommendation-system',
         demo: 'https://movie-recommendation-system-six-phi.vercel.app/',
         description: 'A full-stack AI-powered movie discovery app with personalized recommendations, movie search, likes, and detailed movie cards. Built with React (Vite), FastAPI, Python, Pandas, and scikit-learn.',
+    },
+    {
+        name: 'Digit Recognition',
+        cover: 'https://raw.githubusercontent.com/kartikbhai23/Digit-Recognition/main/cover.webp',
+        category: 'AI',
+        github: 'https://github.com/kartikbhai23/Digit-Recognition',
+        demo: 'https://kartikbhai23.github.io/Digit-Recognition/',
+        description: 'A handwritten digit recognition application that uses a neural network to classify 28×28 pixel digit images. The input is flattened into 784 features, processed by a 64-unit hidden layer, and classified into 10 digit classes using softmax activation.',
     },
 ];
 
