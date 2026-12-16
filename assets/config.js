@@ -133,6 +133,7 @@ const CONFIG_PROJECTS = [
     },
     {
         name: 'PneumoAI - Pneumonia Detection',
+        cover: 'Pneumonia Detection.png',
         icon: 'fas fa-lungs',
         category: 'AI',
         github: 'https://github.com/kartikbhai23/PneumoAI-Hybrid-Deep-Learning',
@@ -150,6 +151,7 @@ const CONFIG_PROJECTS = [
     },
     {
         name: 'Digit Recognition',
+        cover: 'Digit Classification.png',
         icon: 'fas fa-brain',
         category: 'AI',
         github: 'https://github.com/kartikbhai23/Digit-Recognition',
