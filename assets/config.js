@@ -135,7 +135,7 @@ const CONFIG_PROJECTS = [
     },
     {
         name: 'PageSense AI - Smart Page Assistant',
-        cover: 'pagesense-ai.png',
+        cover: 'https://raw.githubusercontent.com/kartikbhai23/Pagesense-ai/main/screenshot/cover%20photo.png',
         category: 'AI',
         github: 'https://github.com/kartikbhai23/Pagesense-ai',
         demo: 'https://pagesense-ai.onrender.com/docs',
