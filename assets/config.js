@@ -142,6 +142,14 @@ const CONFIG_PROJECTS = [
         description: 'An AI-powered Chrome extension that allows users to ask questions about the current webpage. Built using HTML, CSS, JavaScript, FastAPI, and Google Gemini, with a cloud-hosted backend for intelligent webpage understanding.',
     },
     {
+        name: 'PneumoAI - Pneumonia Detection',
+        icon: 'fas fa-lungs',
+        category: 'AI',
+        github: 'https://github.com/kartikbhai23/PneumoAI-Hybrid-Deep-Learning',
+        demo: 'https://pneumoai-hybrid-deep-learning.streamlit.app/',
+        description: 'A hybrid deep-learning system for chest X-ray classification using DenseNet121 for feature extraction and BiLSTM for sequence learning. Includes a Streamlit interface with image upload, predictions, Grad-CAM visualizations, downloadable reports, and performance metrics.',
+    },
+    {
         name: 'Movie Recommendation System',
         cover: 'https://raw.githubusercontent.com/kartikbhai23/movie-recommendation-system/main/images/1.png',
         icon: 'fas fa-film',
