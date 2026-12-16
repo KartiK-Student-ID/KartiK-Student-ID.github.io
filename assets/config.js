@@ -140,6 +140,7 @@ const CONFIG_PROJECTS = [
         github: 'https://github.com/kartikbhai23/Pagesense-ai',
         demo: 'https://pagesense-ai.onrender.com/docs',
         description: 'An AI-powered Chrome extension that allows users to ask questions about the current webpage. Built using HTML, CSS, JavaScript, FastAPI, and Google Gemini, with a cloud-hosted backend for intelligent webpage understanding.',
+    },
     {
         name: 'Movie Recommendation System',
         icon: 'fas fa-film',
@@ -147,7 +148,6 @@ const CONFIG_PROJECTS = [
         github: 'https://github.com/kartikbhai23/movie-recommendation-system',
         demo: 'https://movie-recommendation-system-six-phi.vercel.app',
         description: 'A full-stack AI-powered movie discovery app with personalized recommendations, movie search, likes, and detailed movie cards. Built with React (Vite), FastAPI, Python, Pandas, and scikit-learn.',
-    },
     },
 ];
 
