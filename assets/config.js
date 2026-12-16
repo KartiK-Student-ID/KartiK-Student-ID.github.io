@@ -150,7 +150,7 @@ const CONFIG_PROJECTS = [
     },
     {
         name: 'Digit Recognition',
-        cover: 'https://raw.githubusercontent.com/kartikbhai23/Digit-Recognition/main/cover.webp',
+        icon: 'fas fa-brain',
         category: 'AI',
         github: 'https://github.com/kartikbhai23/Digit-Recognition',
         demo: 'https://kartikbhai23.github.io/Digit-Recognition/',
